@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "94db01f0afa428adaba88a399beb34fdedee50aee759917a109f7e35c3029098",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797063182.2518182
+  },
+  "mnkl": {
+    "password": "91b4d142823f7d20c5f08df69122de43f35f057a988d9619f6d3138485c9a203",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [],
+    "created": 1797065334.7920325
+  }
+}
